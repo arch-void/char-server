@@ -1,0 +1,11 @@
+/.cache/
+/.coverage
+/media/
+__pycache__/
+.idea
+.vscode
+.pytest_cache/
+
+/static/all-MiniLM-L12-v2/
+
+.env

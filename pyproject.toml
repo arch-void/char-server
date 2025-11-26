@@ -1,0 +1,20 @@
+[project]
+name = "chat-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2.8",
+    "django-cors-headers>=4.9.0",
+    "django-debug-toolbar>=6.1.0",
+    "django-extensions>=4.1",
+    "django-model-utils>=5.0.0",
+    "django-rest-framework>=0.1.0",
+    "dotenv>=0.9.9",
+    "langchain-openai>=1.0.3",
+    "langgraph>=1.0.3",
+    "pgvector>=0.4.1",
+    "requests>=2.32.5",
+    "sentence-transformers>=5.1.2",
+]
